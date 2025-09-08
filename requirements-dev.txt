@@ -1,0 +1,7 @@
+-r requirements.txt
+mypy==1.8.0
+wemake-python-styleguide==0.19.2
+pytest==7.4.4
+pytest-cov==4.1.0
+pytest-mock==3.12.0
+types-requests==2.31.0.20240106
